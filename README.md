@@ -4,16 +4,19 @@ Colección de escenarios de Cisco Packet Tracer y archivos de comandos para prac
 
 Estos ejercicios prácticos fueron realizados durante el cursado de diversas materias mientras estudiaba la **Licenciatura en Análisis de Sistemas (Plan 2010)** de la **Universidad Nacional de Salta**.
 
-**Materia:** ______________________________
+**Materia: Redes de la Computadoras I & II**
 
 ## Contenido
 
-- [Estructura](#estructura)
-- [Escenarios y configuraciones](#escenarios-y-configuraciones)
-- [Organización del enrutamiento](#organización-del-enrutamiento)
-- [Cómo utilizar el material](#cómo-utilizar-el-material)
-- [Estado y validación](#estado-y-validación)
-- [Licencia](#licencia)
+- [Packet Tracer — Prácticas de redes](#packet-tracer--prácticas-de-redes)
+  - [Contenido](#contenido)
+  - [Estructura](#estructura)
+  - [Escenarios y configuraciones](#escenarios-y-configuraciones)
+  - [Organización del enrutamiento](#organización-del-enrutamiento)
+    - [DHCP](#dhcp)
+  - [Cómo utilizar el material](#cómo-utilizar-el-material)
+  - [Estado y validación](#estado-y-validación)
+  - [Licencia](#licencia)
 
 ## Estructura
 
